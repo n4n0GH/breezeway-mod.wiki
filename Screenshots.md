@@ -1,0 +1,1 @@
+## Some visuals from the theme
